@@ -1,0 +1,40 @@
+# How memory is managed in Python? 
+🔹 Memory Management in Python
+
+Everything is an object
+
+Numbers, strings, lists, even functions → all are Python objects.
+
+Each object lives in memory (inside a private heap space).
+
+Reference Counting
+
+Python tracks how many variables point to the same object.
+
+When no variable refers to an object, its memory can be freed.
+
+👉 Example:
+
+import sys
+
+x = [1, 2, 3]
+print(sys.getrefcount(x))  # shows how many references point to x
+
+
+Garbage Collection
+
+Python has a built-in garbage collector.
+
+It runs in the background and cleans up objects that are no longer needed (reference count = 0 or circular references).
+
+👉 You can even trigger it manually:
+
+import gc
+gc.collect()  # forces garbage collection
+
+
+Dynamic Allocation
+
+Memory is given when needed at runtime, not fixed at compile time.
+
+That’s why you can grow a list, dictionary, etc. freely.

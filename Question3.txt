@@ -1,0 +1,13 @@
+# What is Python ?
+Python is a high-level programming language.
+
+It is easy to learn and looks like English.
+
+Used in web development, data science, artificial intelligence (AI), automation, app development, game development, and more.
+
+Example of Python code:
+
+print("Hello, World!")
+
+
+This code tells the computer to display Hello, World!

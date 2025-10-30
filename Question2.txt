@@ -1,0 +1,4 @@
+# What is programming ?
+Programming is the process of giving instructions to a computer to perform tasks.
+It involves writing code (a set of commands) in a programming language (like Python, C, Java).
+

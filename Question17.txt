@@ -1,0 +1,28 @@
+# What are negative indexes and why are they used? 
+In Python, when working with sequences like strings, lists, or tuples, you can access elements using indexes.
+
+Normally, indexes start from 0 (from left to right).
+
+But if you use negative indexes, Python starts counting from the end (right to left).
+
+Example:
+
+text = "PYTHON"
+print(text[0])   # P  (first character)
+print(text[-1])  # N  (last character)
+print(text[-2])  # O  (second last character)
+
+Why are they used?
+
+Easy access to last elements without calculating length.
+Example: Instead of writing text[len(text)-1], you can simply use text[-1].
+
+Convenient for slicing when you want a part of the sequence from the end.
+Example:
+
+text = "HELLO WORLD"
+print(text[-5:])   # WORLD
+
+
+So, negative indexing is a shortcut to access elements from the end of a sequence.
+

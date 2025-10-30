@@ -1,0 +1,13 @@
+# what are the  types of Applications ?
+Applications (software) are programs designed to perform specific tasks for users. They are mainly of these types:
+
+Desktop Applications – Installed on a personal computer (e.g., MS Word, Photoshop).
+
+Web Applications – Run on a web browser (e.g., Gmail, YouTube).
+
+Mobile Applications – Run on smartphones/tablets (e.g., WhatsApp, Instagram).
+
+Enterprise Applications – Large-scale apps used in companies (e.g., ERP, CRM software).
+
+Gaming Applications – For entertainment (e.g., PUBG, Minecraft).
+ Utility Applications – Help with specific functions (e.g., antivirus, file manager).
